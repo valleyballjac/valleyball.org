@@ -1,17 +1,48 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-10FXBP9M74"></script>
+<!-- Google tag (gtag.js) - Unified Stream G-5J14GD29XW with local/LAN guard & EEA Consent Mode v2 -->
 <script>
+(function(){
+  var h = location.hostname;
+  var isLocal = !h || location.protocol === 'file:' ||
+    h === 'localhost' || h === '127.0.0.1' || h === '[::1]' ||
+    /^(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(h) ||
+    /\.local$/i.test(h);
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  window.gtag = function(){ dataLayer.push(arguments); };
+  if (isLocal) { window.__vbAnalyticsDisabled = true; return; }
+  var sp;
+  try {
+    sp = new URLSearchParams(location.search);
+    if (sp.get('vb_internal') === '1') localStorage.setItem('vb_internal', '1');
+    else if (sp.get('vb_internal') === '0') localStorage.removeItem('vb_internal');
+  } catch (_) {}
+  var isInternal = false;
+  try { isInternal = localStorage.getItem('vb_internal') === '1'; } catch (_) {}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB']
+  });
+  gtag('set', 'url_passthrough', true);
+  gtag('set', 'ads_data_redaction', true);
+  gtag('set', 'linker', { domains: ['valleyballvs.com', 'valleyball.org', 'cascadiajac.itch.io'] });
   gtag('js', new Date());
-  // Local previews (localhost) must not send data to Analytics
-  if (['localhost', '127.0.0.1', '[::1]'].indexOf(location.hostname) !== -1) window['ga-disable-G-10FXBP9M74'] = true;
-
-  gtag('config', 'G-10FXBP9M74');
+  var cfg = { send_page_view: true };
+  if (isInternal) cfg.traffic_type = 'internal';
+  if (sp && sp.get('vb_debug') === '1') cfg.debug_mode = true;
+  gtag('config', 'G-5J14GD29XW', cfg);
+  var s = document.createElement('script');
+  s.async = true;
+  s.fetchPriority = 'low';
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5J14GD29XW';
+  document.head.appendChild(s);
+})();
 </script>
+<script defer fetchpriority="low" src="vb-analytics.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="The open sport specification of Valleyball: a continuous-momentum arena sport where gravity is your first opponent. Banked coliseum arena, twin elevated target goals, and an unscripted match ball that never leaves play.">
@@ -34,7 +65,7 @@
 /* =========================================================================
    VALLEYBALL: valleyball.org
    The open specification of the sport.
-   Full 8-stop continuous spectral rainbow palette per VB-SPEC v0.4.1.
+   Full 8-stop continuous spectral rainbow palette per VB-SPEC v0.4.2.
    Red, Orange, Yellow, Green, Cyan, Blue, Indigo, Magenta.
    ========================================================================= */
 :root {
@@ -394,7 +425,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
 <main id="main-content" tabindex="-1">
 
   <!-- ===================== HERO ===================== -->
-  <header class="hero">
+  <header class="hero" data-track-section="hero">
     <div id="hero-stars-container" aria-hidden="true">
       <canvas id="stars-canvas"></canvas>
     </div>
@@ -417,8 +448,8 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
       </p>
 
       <div class="hero-cta-row">
-        <a class="athlete-cta-btn" href="https://valleyballvs.com/#rsvp">Dec 27 Championship RSVP ↗</a>
-        <a class="road-link" style="margin-top:0" href="https://valleyballvs.com/">Play Valleyball Versus ↗</a>
+        <a class="athlete-cta-btn" href="https://valleyballvs.com/#rsvp" data-cta="org_hero_rsvp" data-cta-loc="hero">Dec 27 Championship RSVP ↗</a>
+        <a class="road-link" style="margin-top:0" href="https://valleyballvs.com/" data-cta="org_hero_versus" data-cta-loc="hero">Play Valleyball Versus ↗</a>
       </div>
 
       <div class="spectrum-tags">
@@ -523,7 +554,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
           <div class="media-caption">
             <strong>FIELD PERSPECTIVE:</strong> Slow circling panorama across the running lanes, central strike circle, and the towering northern target goal.
           </div>
-          <div class="spec-pill" style="border-color:var(--spec-yellow);color:var(--spec-yellow)">Regulation Coliseum v0.4.1</div>
+          <div class="spec-pill" style="border-color:var(--spec-yellow);color:var(--spec-yellow)">Regulation Coliseum v0.4.2</div>
         </div>
       </div>
 
@@ -746,7 +777,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
 
           <div class="athlete-cta-row">
             <span style="font-family:var(--mono);font-size:12px;color:var(--sub)">Interactive 3D Collector Deck · Foil Fronts & Back Dossiers</span>
-            <a class="athlete-cta-btn" href="athletes.html">
+            <a class="athlete-cta-btn" href="athletes.html" data-cta="open_collector_deck" data-cta-loc="athletes">
               Open 10-Card Collector Deck ↗
             </a>
           </div>
@@ -768,17 +799,17 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
         <!-- Title 1: Versus (Playable Now) -->
         <article class="road-card" style="border-color:rgba(127,227,176,.4)">
           <div class="road-visual">
-            <img src="img/04_2v2_quad_splitscreen_multiplayer.png" alt="Valleyball Versus v0.4.1 2v2 quad splitscreen multiplayer in action" loading="lazy">
+            <img src="img/04_2v2_quad_splitscreen_multiplayer.png" alt="Valleyball Versus v0.4.2 2v2 quad splitscreen multiplayer in action" loading="lazy">
           </div>
           <div class="road-body">
-            <span class="status-pill status-pill--live">Playable now · v0.4.1</span>
+            <span class="status-pill status-pill--live">Playable now · v0.4.2</span>
             <div class="road-title">Valleyball Versus</div>
             <p>Four athletes, quad split-screen, zero whistles. The purest, most direct way to experience the sport. Grab up to four controllers, arcade fight-sticks, or share a keyboard for local 1v1 duels or 2v2 team competition with full real-time physics.</p>
             <div style="display:flex;gap:10px;align-items:center;margin-top:auto;flex-wrap:wrap">
-              <a class="road-link" href="https://valleyballvs.com/#rsvp">Dec 27 RSVP ↗</a>
-              <a class="road-link" href="https://valleyballvs.com" style="opacity:.9">Valleyball Versus ↗</a>
-              <a class="road-link" href="https://valleyballvs.com/how-to-play.html" style="opacity:.85">How to Play Guide ↗</a>
-              <a class="road-link" href="https://cascadiajac.itch.io/valleyball-versus" target="_blank" rel="noopener" style="opacity:.85">Play on itch.io ↗</a>
+              <a class="road-link" href="https://valleyballvs.com/#rsvp" data-cta="org_roadmap_rsvp" data-cta-loc="org_roadmap">Dec 27 RSVP ↗</a>
+              <a class="road-link" href="https://valleyballvs.com" data-cta="org_roadmap_versus" data-cta-loc="org_roadmap" style="opacity:.9">Valleyball Versus ↗</a>
+              <a class="road-link" href="https://valleyballvs.com/how-to-play.html" data-cta="org_roadmap_howto" data-cta-loc="org_roadmap" style="opacity:.85">How to Play Guide ↗</a>
+              <a class="road-link" href="https://cascadiajac.itch.io/valleyball-versus" target="_blank" rel="noopener" data-cta-loc="org_roadmap" style="opacity:.85">Play on itch.io ↗</a>
             </div>
           </div>
         </article>
@@ -836,7 +867,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
       <a href="https://valleyballvs.com/privacy/">Privacy</a>
     </nav>
     <div class="foot-meta">
-      © 2026 Valleyball. All rights reserved. // Continuous-Momentum Arena Sport · Open Specification · v0.4.1
+      © 2026 Valleyball. All rights reserved. // Continuous-Momentum Arena Sport · Open Specification · v0.4.2
     </div>
   </div>
 </footer>
@@ -969,10 +1000,20 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
     let isDragging = false;
     let prevMouseX = 0;
     let manualRotSpeed = 0;
+    let globeTracked = false;
+
+    function trackGlobeInteract() {
+      if (globeTracked) return;
+      globeTracked = true;
+      if (typeof window.vbTrack === 'function') {
+        window.vbTrack('globe_interact', { interaction_type: 'drag' });
+      }
+    }
 
     mount.addEventListener('mousedown', (e) => {
       isDragging = true;
       prevMouseX = e.clientX;
+      trackGlobeInteract();
     });
     window.addEventListener('mouseup', () => { isDragging = false; });
     window.addEventListener('mousemove', (e) => {
@@ -989,6 +1030,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
       if (e.touches.length > 0) {
         isDragging = true;
         prevMouseX = e.touches[0].clientX;
+        trackGlobeInteract();
       }
     }, { passive: true });
     window.addEventListener('touchend', () => { isDragging = false; });
