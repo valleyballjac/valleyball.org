@@ -46,9 +46,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Valleyball Links</title>
-<meta name="description" content="Valleyball, a new sport from Eugene. RSVP for the December 27 Championship, find the free Monday playtests, play in your browser and follow along.">
+<meta name="description" content="Valleyball: a brand-new 3D physics sport. RSVP for the December 27 Championship in Eugene, find free Monday playtests, play in your browser, and follow along.">
 <meta property="og:title" content="Valleyball Links">
-<meta property="og:description" content="A new sport from Eugene. RSVP for the December 27 Championship, find the Monday playtests and follow along.">
+<meta property="og:description" content="A brand-new 3D physics sport. RSVP for the December 27 Championship in Eugene, find free Monday playtests, and follow along.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://valleyball.org/links/">
 <meta property="og:image" content="https://valleyball.org/hero_globe_space.png">
@@ -89,7 +89,7 @@ h1 {
   background:rgba(20,20,30,.82); border:1px solid var(--edge);
   display:flex; align-items:center; gap:14px;
 }
-.next .date { flex:none; width:58px; text-align:center; border-radius:8px; padding:6px 0; background:var(--spectral); color:#030308; font-weight:700; }
+.next .date { flex:none; width:58px; text-align:center; border-radius:8px; padding:6px 0; border:2px solid transparent; background:linear-gradient(#0A0A0F,#0A0A0F) padding-box, var(--spectral) border-box; color:#F5F5F7; font-weight:700; }
 .next .date small { display:block; font-size:11px; letter-spacing:.16em; }
 .next .date span { display:block; font-family:var(--display); font-size:22px; line-height:1.1; }
 .next .what { font-size:15px; line-height:1.4; color:var(--sub); }
@@ -101,21 +101,23 @@ h1 {
   background:rgba(20,20,30,.88); border:1px solid var(--edge2); border-radius:12px; padding:15px 16px;
   transition:transform .12s ease, border-color .12s ease, background .12s ease;
 }
-.btn:hover, .btn:focus-visible { transform:translateY(-2px); border-color:rgba(255,255,255,.45); background:rgba(28,28,42,.95); outline:none; }
+.btn:hover { transform:translateY(-2px); border-color:rgba(255,255,255,.45); background:rgba(28,28,42,.95); }
+.btn:focus-visible { transform:translateY(-2px); border-color:rgba(255,255,255,.45); background:rgba(28,28,42,.95); outline:2px solid #00E5FF; outline-offset:3px; }
 .btn .ic { flex:none; width:38px; height:38px; border-radius:9px; display:grid; place-items:center; font-size:19px; background:rgba(255,255,255,.07); }
 .btn .tx b { display:block; font-size:16px; font-weight:700; }
 .btn .tx span { display:block; font-size:13.5px; color:var(--mute); margin-top:2px; }
-.btn.primary { border:0; position:relative; background:var(--spectral); color:#030308; }
-.btn.primary .ic { background:rgba(3,3,8,.18); }
-.btn.primary .tx span { color:rgba(3,3,8,.72); }
-.btn.primary:hover { background:var(--spectral); filter:brightness(1.08); }
+.btn.primary { border:2px solid transparent; position:relative; background:linear-gradient(#0E0E18,#0E0E18) padding-box, var(--spectral) border-box; color:#F5F5F7; }
+.btn.primary .ic { background:rgba(255,255,255,.10); }
+.btn.primary .tx span { color:var(--sub); }
+.btn.primary:hover { background:linear-gradient(#161626,#161626) padding-box, var(--spectral) border-box; filter:brightness(1.06); }
 
 .social { margin-top:28px; display:flex; justify-content:center; gap:14px; flex-wrap:wrap; }
 .social a {
   width:48px; height:48px; border-radius:50%; display:grid; place-items:center;
   background:rgba(20,20,30,.88); border:1px solid var(--edge2); transition:transform .12s ease, border-color .12s ease;
 }
-.social a:hover, .social a:focus-visible { transform:translateY(-2px); border-color:rgba(255,255,255,.45); outline:none; }
+.social a:hover { transform:translateY(-2px); border-color:rgba(255,255,255,.45); }
+.social a:focus-visible { transform:translateY(-2px); border-color:rgba(255,255,255,.45); outline:2px solid #00E5FF; outline-offset:3px; }
 .social svg { width:22px; height:22px; }
 .foot { margin-top:26px; font-family:var(--mono); font-size:12px; color:var(--mute); letter-spacing:.06em; }
 .foot a { color:var(--sub); }
