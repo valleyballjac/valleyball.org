@@ -45,19 +45,19 @@
 <script defer fetchpriority="low" src="vb-analytics.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The open sport specification of Valleyball: a continuous-momentum 3D physics arena sport played on a sloped court with banked walls, two elevated goal hoops, and a match ball that never leaves play.">
+<meta name="description" content="The rules, court, ball, and history of Valleyball: a full-contact ball sport played in a sloped bowl with two raised hoops, where the ends swap after every goal and the ball never leaves play.">
 <meta property="og:title" content="Valleyball: The Sport">
-<meta property="og:description" content="The open sport specification of Valleyball: a continuous-momentum 3D physics arena sport played on a sloped court with banked walls, two elevated goal hoops, and a match ball that never leaves play.">
+<meta property="og:description" content="The rules, court, ball, and history of Valleyball: a full-contact ball sport played in a sloped bowl with two raised hoops, where the ends swap after every goal and the ball never leaves play.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://valleyball.org/">
 <meta property="og:image" content="https://valleyball.org/hero_globe_space.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Valleyball: The Sport">
-<meta name="twitter:description" content="A continuous-momentum 3D physics sport played on a sloped court where the ball never leaves play.">
+<meta name="twitter:description" content="The rules, court, ball, and history of Valleyball: a full-contact ball sport played in a sloped bowl with two raised hoops, where the ends swap after every goal and the ball never leaves play.">
 <meta name="twitter:image" content="https://valleyball.org/hero_globe_space.png">
 <link rel="icon" href="mark-sm.png">
 <link rel="canonical" href="https://valleyball.org/">
-<title>Valleyball: The Sport</title>
+<title>Valleyball: Rules and History of the Sport</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;700&family=Syncopate:wght@400;700&display=swap">
@@ -189,15 +189,6 @@ strong{color:var(--chalk);font-weight:500}
             max-width:40ch;text-wrap:balance;margin:0 auto;color:#fff}
 .hero-sub{margin:22px auto 0;max-width:58ch;font-weight:300;color:var(--sub)}
 
-/* Spectrum Pill Badges */
-.spectrum-tags{
-  display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:center;margin-top:24px;
-}
-.spec-pill{
-  font-family:var(--mono);font-size:10px;letter-spacing:.15em;text-transform:uppercase;
-  padding:4px 10px;border-radius:20px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);
-}
-
 /* ============================== MEDIA SHOWCASE CARDS ============================== */
 .media-card{
   margin-top:clamp(28px,4vw,42px);
@@ -207,16 +198,6 @@ strong{color:var(--chalk);font-weight:500}
   overflow:hidden;
   box-shadow:0 12px 36px rgba(0,0,0,.6);
 }
-.media-card-header{
-  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;
-  padding:14px 20px;background:rgba(255,255,255,.02);border-bottom:1px solid var(--edge);
-  gap:12px;
-}
-.media-card-title{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--chalk)}
-.media-telemetry{
-  display:flex;gap:18px;font-family:var(--mono);font-size:10.5px;color:var(--mute);letter-spacing:.12em;
-}
-.media-val{color:var(--spec-green);font-weight:bold}
 .media-video-wrap{
   position:relative;width:100%;background:#05060b;overflow:hidden;
 }
@@ -313,88 +294,85 @@ strong{color:var(--chalk);font-weight:500}
 .ball-body{padding:18px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .ball-body p{font-size:13.5px;margin:0;color:var(--mute);line-height:1.6}
 
-/* ============================== ROADMAP ============================== */
-.roadmap-grid{
-  display:grid;gap:clamp(22px,3vw,30px);grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
-  align-items:stretch;margin-top:clamp(32px,4.2vw,44px);
-}
-.road-card{
-  border:1px solid var(--edge2);border-radius:14px;overflow:hidden;background:var(--surface);
-  display:flex;flex-direction:column;position:relative;
-}
-.road-visual{width:100%;aspect-ratio:16/10;position:relative;overflow:hidden;background:#07070C}
-.road-visual img{width:100%;height:100%;object-fit:cover}
-
-.placeholder-concept{
-  width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  background:radial-gradient(circle at 50% 50%,#1a1f33 0%,#090a12 85%);
-  padding:24px;text-align:center;border-bottom:1px solid var(--edge);position:relative;
-}
-.placeholder-concept::before{
-  content:"";position:absolute;inset:0;
-  background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
-                   linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
-  background-size:24px 24px;pointer-events:none;
-}
-.concept-badge{
-  font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;
-  padding:4px 10px;border-radius:4px;margin-bottom:12px;border:1px solid var(--edge2);
-}
-.concept-badge--dev{color:var(--spec-cyan);border-color:rgba(0,229,255,.35);background:rgba(0,229,255,.08)}
-.concept-badge--des{color:var(--spec-yellow);border-color:rgba(255,208,0,.35);background:rgba(255,208,0,.08)}
-.concept-graphic{font-family:var(--display);font-size:15px;letter-spacing:.14em;font-weight:700;color:var(--chalk);margin-bottom:6px}
-.concept-sub{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--mute);text-transform:uppercase}
-
-.road-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
-.status-pill{
-  font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
-  border:1px solid var(--edge2);border-radius:4px;padding:4px 9px;align-self:flex-start;
-}
-.status-pill--live{color:#7FE3B0;border-color:rgba(127,227,176,.4);background:rgba(127,227,176,.08)}
-.status-pill--dev{color:var(--spec-cyan);border-color:rgba(0,229,255,.4);background:rgba(0,229,255,.08)}
-.status-pill--des{color:var(--spec-yellow);border-color:rgba(255,208,0,.4);background:rgba(255,208,0,.08)}
-
-.road-title{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--chalk)}
-.road-body p{font-size:13.5px;margin:0;color:var(--mute);max-width:none;line-height:1.6}
-.road-link{
-  font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
-  text-decoration:none;color:var(--chalk);border:1px solid var(--edge2);border-radius:6px;
-  padding:12px 18px;align-self:flex-start;margin-top:auto;transition:all .18s ease;
-  background:rgba(255,255,255,.04);
-}
-.road-link:hover{background:rgba(255,255,255,.12);border-color:var(--chalk);transform:translateY(-1px)}
-.road-link:focus-visible{outline:2px solid var(--spec-cyan);outline-offset:2px}
-
-/* ============================== ATHLETES SHOWCASE ============================== */
-.athlete-showcase-card{
-  border:1px solid var(--edge2);border-radius:14px;overflow:hidden;background:var(--surface);
-  margin-top:clamp(30px,4vw,44px);box-shadow:0 12px 36px rgba(0,0,0,.6);
-}
-.athlete-wall-visual{width:100%;aspect-ratio:1920/840;position:relative;overflow:hidden;background:#07070C}
-.athlete-wall-visual img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.athlete-showcase-body{padding:clamp(22px,3.5vw,34px);display:flex;flex-direction:column;gap:20px}
-.athlete-preview-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:10px;
-}
-.athlete-chip{
-  background:rgba(255,255,255,.03);border:1px solid var(--edge);border-radius:8px;
-  padding:12px 14px;display:flex;align-items:center;gap:12px;transition:all .18s ease;
-  text-decoration:none;
-}
-.athlete-chip:hover{
-  background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.3);transform:translateY(-2px);
-}
-.athlete-chip-color{width:12px;height:12px;border-radius:50%;flex-shrink:0;box-shadow:0 0 8px currentColor}
-.athlete-chip-info{display:flex;flex-direction:column;gap:2px}
-.athlete-chip-name{font-family:var(--display);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--chalk)}
-.athlete-chip-role{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-.athlete-cta-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:12px;padding-top:18px;border-top:1px solid var(--edge)}
+/* ============================== BUTTON ============================== */
 .athlete-cta-btn{
   font-family:var(--display);font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
   padding:14px 24px;border-radius:6px;background:#fff;color:#000;text-decoration:none;
   display:inline-flex;align-items:center;gap:10px;transition:transform .14s ease,background .18s ease,box-shadow .18s ease;
 }
 .athlete-cta-btn:hover{background:#e2e8f0;transform:translateY(-1px);box-shadow:0 6px 20px rgba(255,255,255,.2)}
+
+/* ============================== SECTION NAV ============================== */
+.org-nav{position:sticky;top:4px;z-index:90;background:rgba(3,3,8,.88);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
+.org-nav-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:54px}
+.org-nav-brand{font-size:13px;text-decoration:none;flex:none}
+.org-nav-links{display:flex;gap:4px 22px;overflow-x:auto;scrollbar-width:none}
+.org-nav-links::-webkit-scrollbar{display:none}
+.org-nav-links a{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--sub);text-decoration:none;padding:10px 0;white-space:nowrap}
+.org-nav-links a:hover{color:var(--chalk)}
+.org-nav-links a:focus-visible{outline:2px solid var(--spec-cyan);outline-offset:3px}
+@media(max-width:560px){.org-nav-brand{display:none}.org-nav-inner{justify-content:flex-start}.org-nav-links{gap:4px 13px}.org-nav-links a{font-size:10.5px;letter-spacing:.1em}}
+section[id]{scroll-margin-top:64px}
+
+/* ============================== RULES ============================== */
+.rules-meta{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:-8px 0 0}
+.rules-list{list-style:none;counter-reset:rule;margin:clamp(26px,3.6vw,38px) 0 0;padding:0;
+  display:grid;grid-template-columns:1fr;border-top:1px solid var(--edge)}
+@media(min-width:860px){.rules-list{grid-template-columns:1fr 1fr;column-gap:clamp(28px,4vw,48px)}}
+.rules-list li{counter-increment:rule;display:grid;grid-template-columns:40px 1fr;gap:4px 12px;
+  padding:18px 0;border-bottom:1px solid var(--edge);align-content:start}
+.rules-list li::before{content:counter(rule,decimal-leading-zero);grid-row:1 / span 2;
+  font-family:var(--mono);font-size:13px;font-weight:700;color:var(--spec-cyan);padding-top:1px}
+.rules-list h3{font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--chalk);margin:0}
+.rules-list p{margin:0;font-size:15px;line-height:1.6;color:var(--sub)}
+.standard-card{margin-top:clamp(28px,4vw,40px);border:1px solid var(--edge2);border-radius:14px;
+  background:var(--surface);overflow:hidden}
+.standard-head{padding:12px 20px;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--spec-cyan);border-bottom:1px solid var(--edge);background:rgba(0,229,255,.05)}
+.standard-grid{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:var(--edge)}
+.standard-grid div{padding:14px 20px;background:var(--surface)}
+.standard-grid dt{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.standard-grid dd{margin:4px 0 0;color:var(--chalk);font-size:15px}
+
+/* ============================== HISTORY ============================== */
+.timeline{--tl-pad:clamp(20px,3vw,30px);list-style:none;margin:clamp(26px,3.6vw,38px) 0 0;
+  padding:0 0 0 var(--tl-pad);border-left:2px solid var(--edge2)}
+.timeline li{position:relative;padding:0 0 26px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:calc(-1 * var(--tl-pad) - 7px);top:5px;width:12px;height:12px;
+  border-radius:50%;background:var(--obsidian);border:2px solid var(--mute)}
+.timeline li.is-next::before{border-color:var(--spec-yellow);background:var(--spec-yellow);box-shadow:0 0 10px var(--spec-yellow)}
+.timeline time{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.timeline li.is-next time{color:var(--spec-yellow)}
+.timeline h3{font-family:var(--display);font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--chalk);margin:4px 0 6px;line-height:1.4}
+.timeline p{margin:0;font-size:15px}
+.timeline a{color:var(--spec-cyan);text-decoration:none;white-space:nowrap}
+.timeline a:hover{text-decoration:underline}
+
+/* ============================== WHERE TO PLAY ============================== */
+.play-list{margin-top:clamp(22px,3vw,32px);display:flex;flex-direction:column;border:1px solid var(--edge2);
+  border-radius:14px;overflow:hidden;background:var(--surface)}
+.play-row{display:grid;grid-template-columns:150px 230px 1fr auto;align-items:center;gap:8px 20px;
+  padding:18px 22px;border-bottom:1px solid var(--edge);text-decoration:none;color:inherit}
+.play-row:last-child{border-bottom:none}
+a.play-row{transition:background .18s ease}
+a.play-row:hover{background:rgba(255,255,255,.05)}
+a.play-row:focus-visible{outline:2px solid var(--spec-cyan);outline-offset:-2px}
+.play-title{font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--chalk)}
+.play-desc{font-size:14.5px;color:var(--sub)}
+.play-go{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--spec-cyan)}
+@media(max-width:820px){.play-row{grid-template-columns:1fr}}
+.status-pill{
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
+  border:1px solid var(--edge2);border-radius:4px;padding:4px 9px;justify-self:start;
+}
+.status-pill--live{color:#7FE3B0;border-color:rgba(127,227,176,.4);background:rgba(127,227,176,.08)}
+.status-pill--dev{color:var(--spec-cyan);border-color:rgba(0,229,255,.4);background:rgba(0,229,255,.08)}
+.status-pill--des{color:var(--spec-yellow);border-color:rgba(255,208,0,.4);background:rgba(255,208,0,.08)}
 
 /* ============================== FOOTER ============================== */
 footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(--edge)}
@@ -422,9 +400,21 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="top-spectral-bar" aria-hidden="true"></div>
+<header class="org-nav">
+  <div class="wrap org-nav-inner">
+    <a class="org-nav-brand wordmark" href="/">Valleyball</a>
+    <nav class="org-nav-links" aria-label="Sections">
+      <a href="#rules">Rules</a>
+      <a href="#arena">Court</a>
+      <a href="#equipment">Ball</a>
+      <a href="#history">History</a>
+      <a href="#play">Play</a>
+    </nav>
+  </div>
+</header>
 <main id="main-content" tabindex="-1">
 
-  <!-- ===================== HERO ===================== -->
+  <!-- ===================== HERO: what the sport is ===================== -->
   <header class="hero" data-track-section="hero">
     <div id="hero-stars-container" aria-hidden="true">
       <canvas id="stars-canvas"></canvas>
@@ -438,54 +428,32 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
       </div>
 
       <div class="wordmark hero-word">Valleyball</div>
-      <div class="hero-tag">Continuous-Momentum Arena Sport // Open Specification</div>
+      <div class="hero-tag">Continuous-Momentum Arena Sport</div>
 
       <div class="hero-line" aria-hidden="true"></div>
 
       <h1 class="hero-claim">Millennia of sporting tradition.<br>A brand-new kind of competition.</h1>
       <p class="hero-sub">
-        A human-designed sport built from the ground up for digital play, meant to celebrate millennia of sport. Sloped turf, banked perimeter walls, two elevated hoops, and a ball that never leaves play.
+        A full-contact ball sport played in a sloped bowl with two raised hoops. Score through the hoop you attack and the ends swap at once. No out of bounds, no fouls, and the clock never stops.
       </p>
 
       <div class="hero-cta-row">
-        <a class="athlete-cta-btn" href="https://valleyballvs.com/#rsvp" data-cta="org_hero_rsvp" data-cta-loc="hero">Dec 27 Championship RSVP ↗</a>
-        <a class="road-link" style="margin-top:0" href="https://valleyballvs.com/" data-cta="org_hero_versus" data-cta-loc="hero">Play Valleyball Versus ↗</a>
-      </div>
-
-      <div class="spectrum-tags">
-        <span class="spec-pill" style="border-color:rgba(255,42,66,.4);color:var(--spec-red)">Red // Origin</span>
-        <span class="spec-pill" style="border-color:rgba(255,107,0,.4);color:var(--spec-orange)">Orange // Momentum</span>
-        <span class="spec-pill" style="border-color:rgba(255,208,0,.4);color:var(--spec-yellow)">Yellow // Goal Reach</span>
-        <span class="spec-pill" style="border-color:rgba(16,229,106,.4);color:var(--spec-green)">Green // Incline Play</span>
-        <span class="spec-pill" style="border-color:rgba(0,229,255,.4);color:var(--spec-cyan)">Cyan // Aerodynamics</span>
-        <span class="spec-pill" style="border-color:rgba(31,101,255,.4);color:var(--spec-blue)">Blue // Court Track</span>
-        <span class="spec-pill" style="border-color:rgba(107,17,255,.4);color:var(--spec-indigo)">Indigo // Trajectory</span>
-        <span class="spec-pill" style="border-color:rgba(224,0,184,.4);color:var(--spec-magenta)">Magenta // Kinetic Peak</span>
+        <a class="athlete-cta-btn" href="#rules" data-cta="org_hero_rules" data-cta-loc="hero">Read the Rules</a>
       </div>
     </div>
   </header>
 
-  <!-- ===================== THE SPORT PRINCIPLES & GRAVITY DEMO ===================== -->
+  <!-- ===================== THE SPORT IN ONE LOOK ===================== -->
   <section class="band" id="principles">
     <div class="wrap">
-      <p class="eyebrow eyebrow--yellow">Core sport principles</p>
+      <p class="eyebrow eyebrow--yellow">The Sport</p>
       <h2>Play The Slope. Keep The Ball Moving.</h2>
       <p class="lede">
-        Valleyball combines aerial reads from volleyball, ground challenges and slide tackles from soccer, and the speed of banked-bowl sports on a court that never flattens out.
+        Aerial reads from volleyball, tackles from soccer, and the speed of a banked bowl, on a court that never flattens out.
       </p>
-      <p>
-        Every shot toward a goal hoop has to climb the slope against gravity. Any miss slows at the crest and rolls back down toward midfield. There are no sidelines, no fouls, and no whistles after a goal.
-      </p>
+      <p>Every shot at a hoop climbs against gravity. A miss slows at the crest and rolls back toward midfield.</p>
 
-      <!-- Live Action Physics Demonstration -->
       <div class="media-card">
-        <div class="media-card-header">
-          <div class="media-card-title">Live Physics // Slope &amp; Momentum</div>
-          <div class="media-telemetry">
-            <div>SIMULATION: <span class="media-val">60 HZ DETERMINISTIC</span></div>
-            <div>STATUS: <span class="media-val">ZERO STOPPAGE · IN PLAY</span></div>
-          </div>
-        </div>
         <div class="media-video-wrap">
           <video
             autoplay
@@ -502,39 +470,86 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
           </video>
         </div>
         <div class="media-card-footer">
-          <div class="media-caption">
-            <strong>IN PLAY:</strong> The 1.5m Big Ball lands on the banked wall and rolls back toward the hoop. Green chases it downhill and dives it through.
-          </div>
-          <div class="spec-pill" style="border-color:var(--spec-cyan);color:var(--spec-cyan)">Real-Time Rigid-Body Physics</div>
+          <div class="media-caption">The Big Ball comes off the bank and rolls back toward the hoop. Green chases it down and dives it through.</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== DEDICATED ARENA SECTION ===================== -->
+  <!-- ===================== THE RULES ===================== -->
+  <section class="band" id="rules">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--cyan">The Rules</p>
+      <h2>The Rules Of Valleyball</h2>
+      <p class="rules-meta">Current as of December 2026</p>
+
+      <ol class="rules-list">
+        <li>
+          <h3>The goal</h3>
+          <p>Put the ball through the hoop you are attacking. Every goal is worth 1 point, from anywhere on the court.</p>
+        </li>
+        <li>
+          <h3>The swap</h3>
+          <p>After every goal the ends swap at once. The hoop you just scored in is now the one you defend. Play does not stop.</p>
+        </li>
+        <li>
+          <h3>A full goal</h3>
+          <p>The whole ball must pass through the ring, from either side. A ball knocked back out before it fully crosses is no goal.</p>
+        </li>
+        <li>
+          <h3>Own goals</h3>
+          <p>A ball put through the hoop your team defends scores for the other team. The ends still swap.</p>
+        </li>
+        <li>
+          <h3>Always live</h3>
+          <p>There are no sidelines and no out of bounds. Walls, banks, and ramps are all in play. A ball that leaves the court drops back in from 10 m up, and the clock keeps running.</p>
+        </li>
+        <li>
+          <h3>Full contact</h3>
+          <p>Tackles, slides, dives, and collisions are legal. There are no fouls, cards, or free kicks.</p>
+        </li>
+        <li>
+          <h3>No touch limits</h3>
+          <p>Touch the ball as often as you like. Dribble it, juggle it, volley it, or bank it off a wall.</p>
+        </li>
+        <li>
+          <h3>Kickoff</h3>
+          <p>Each team starts on the raised ramps at the end it defends. The ball drops from 10 m above the court and play starts on GO.</p>
+        </li>
+        <li>
+          <h3>Clear the Circle</h3>
+          <p>At 0:00, play goes on while the ball is inside either scoring circle, the yellow and orange circle under each hoop. The match ends once the ball is outside both circles and touches the ground. Goals before then count.</p>
+        </li>
+        <li>
+          <h3>Golden Goal</h3>
+          <p>Tied at full time? The next goal wins. Players may agree to timed overtime or a draw instead.</p>
+        </li>
+      </ol>
+
+      <div class="standard-card">
+        <div class="standard-head">Tournament standard</div>
+        <dl class="standard-grid">
+          <div><dt>Teams</dt><dd>1v1 or 2v2</dd></div>
+          <div><dt>Match</dt><dd>5 minutes, running clock</dd></div>
+          <div><dt>Ball</dt><dd>Valley Ball, 1.0 m</dd></div>
+          <div><dt>Ties</dt><dd>Golden Goal</dd></div>
+          <div><dt>Strike assist</dt><dd>Standard, or Pure Sim by agreement</dd></div>
+          <div><dt>Athletes</dt><dd>Identical size, speed, and reach. Looks are cosmetic.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== THE COURT ===================== -->
   <section class="band" id="arena">
     <div class="wrap">
       <p class="eyebrow eyebrow--cyan">The Court</p>
       <h2>The Valley Court</h2>
       <p class="lede">
-        Valleyball is played inside a sunken, sloped turf bowl enclosed by continuous perimeter glass. Steep banked walls turn wide shots back into play beneath two elevated goal hoops.
-      </p>
-      <p>
-        There are no sidelines or out-of-bounds calls to bail out a mistake. Miss the hoop and the wall keeps the ball live, rolling it straight back down toward midfield.
-      </p>
-      <p>
-        Mesoamerican ball courts used sloped walls that made reaching vertical rings physically demanding. Modern sports flattened courts out, and Valleyball puts the incline back.
+        A sunken, sloped bowl closed in by banked walls and glass, with a hoop raised at each end. A miss never goes out. The wall sends it back down toward midfield.
       </p>
 
-      <!-- Slower Cinematic Flyover Showcase -->
       <div class="media-card">
-        <div class="media-card-header">
-          <div class="media-card-title">Court Layout // 360° Sloped Turf Bowl</div>
-          <div class="media-telemetry">
-            <div>BOUNDARIES: <span class="media-val">0 WHISTLES</span></div>
-            <div>PERIMETER: <span class="media-val">CONTINUOUS BANK</span></div>
-          </div>
-        </div>
         <div class="media-video-wrap">
           <video
             autoplay
@@ -551,104 +566,76 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
           </video>
         </div>
         <div class="media-card-footer">
-          <div class="media-caption">
-            <strong>COURT VIEW:</strong> Slow flyover across the side running tracks, center strike circle, and the north goal hoop.
-          </div>
-          <div class="spec-pill" style="border-color:var(--spec-yellow);color:var(--spec-yellow)">Valley Court v0.5.0</div>
+          <div class="media-caption">Flyover of the side tracks, the center basin, and the north hoop.</div>
         </div>
       </div>
 
-      <!-- Complete 8-Element Color-Coded Breakdown -->
       <div class="arena-grid-8">
-        <!-- 1. Red -->
         <div class="arena-elem-card card-spec-red">
           <span class="elem-badge">01 // Midfield</span>
-          <div class="elem-title">Center Strike Basin</div>
-          <p class="elem-desc">The lowest spot on the court. Kickoff drops the ball from ceiling height (10.0m) above midfield, and downhill slopes funnel loose balls back into this zone.</p>
+          <div class="elem-title">Center Basin</div>
+          <p class="elem-desc">The lowest point on the court. Loose balls roll back here.</p>
         </div>
-
-        <!-- 2. Orange -->
         <div class="arena-elem-card card-spec-orange">
-          <span class="elem-badge">02 // Gradient Surface</span>
+          <span class="elem-badge">02 // Slope</span>
           <div class="elem-title">Neutral Incline</div>
-          <p class="elem-desc">Continuous sloped turf linking the center basin to both ends. Climbing uphill to attack burns speed, while sliding downhill builds momentum for steals and saves.</p>
+          <p class="elem-desc">Uphill burns speed. Downhill builds it.</p>
         </div>
-
-        <!-- 3. Yellow -->
         <div class="arena-elem-card card-spec-yellow">
           <span class="elem-badge">03 // High Ground</span>
           <div class="elem-title">Elevated Goal Decks</div>
-          <p class="elem-desc">Raised decks sitting beneath each goal hoop, giving athletes a high launch point for jump spikes and goal-line blocks.</p>
+          <p class="elem-desc">Raised ground under each hoop for spikes and goal-line blocks.</p>
         </div>
-
-        <!-- 4. Green -->
         <div class="arena-elem-card card-spec-green">
           <span class="elem-badge">04 // Speed Lanes</span>
-          <div class="elem-title">Approach Running Tracks</div>
-          <p class="elem-desc">Lateral running lanes flanking the center bowl where athletes can sprint upfield toward the scoring zone.</p>
+          <div class="elem-title">Running Tracks</div>
+          <p class="elem-desc">Side lanes for sprinting upfield.</p>
         </div>
-
-        <!-- 5. Cyan -->
         <div class="arena-elem-card card-spec-cyan">
-          <span class="elem-badge">05 // Wall Rebounds</span>
-          <div class="elem-title">Banked Perimeters</div>
-          <p class="elem-desc">Curved perimeter slopes and tall glass walls that eliminate out-of-bounds play. Wide strikes climb the bank and rebound back toward midfield.</p>
+          <span class="elem-badge">05 // Walls</span>
+          <div class="elem-title">Banked Perimeter</div>
+          <p class="elem-desc">Curved banks and glass. Wide shots come back into play.</p>
         </div>
-
-        <!-- 6. Blue -->
         <div class="arena-elem-card card-spec-blue">
-          <span class="elem-badge">06 // Scoring Target</span>
-          <div class="elem-title">Twin Goal Hoops</div>
-          <p class="elem-desc">Two open vertical rings suspended 10m above the court at North and South. Both sides are open, and scoring immediately flips which hoop each team attacks.</p>
+          <span class="elem-badge">06 // Targets</span>
+          <div class="elem-title">Twin Hoops</div>
+          <p class="elem-desc">Open rings 10 m up at each end. Either side of the ring scores.</p>
         </div>
-
-        <!-- 7. Indigo -->
         <div class="arena-elem-card card-spec-indigo">
           <span class="elem-badge">07 // End Slopes</span>
           <div class="elem-title">Baseline Ramparts</div>
-          <p class="elem-desc">Steep slopes behind each goal hoop that keep missed shots in play and funnel high rebounds back toward the hoop mouth.</p>
+          <p class="elem-desc">Steep slopes behind each hoop keep misses in play.</p>
         </div>
-
-        <!-- 8. Magenta -->
         <div class="arena-elem-card card-spec-magenta">
-          <span class="elem-badge">08 // Live Displays</span>
-          <div class="elem-title">Court Scoreboards</div>
-          <p class="elem-desc">Arena displays tracking live scores, attack direction arrows, the match clock, and post-match Hustle Board stats.</p>
+          <span class="elem-badge">08 // Displays</span>
+          <div class="elem-title">Scoreboards</div>
+          <p class="elem-desc">Score, clock, and which hoop each team attacks.</p>
         </div>
       </div>
-
     </div>
   </section>
 
   <!-- ===================== THE MATCH BALLS ===================== -->
   <section class="band" id="equipment">
     <div class="wrap">
-      <p class="eyebrow eyebrow--green">The official match balls</p>
-      <h2>High-Contrast Geometry. Three Match Weights.</h2>
-      <p class="lede">
-        Every match ball uses bold color panels and embossed terrain lines so you can read spin, bounce, and trajectory across the court in a split second.
-      </p>
-      <p>
-        Every ball scores 1 point per goal. Picking between the 0.4m Foot Ball, 1.0m Valley Ball, and 1.5m Big Ball lets players set the pace and physicality of the match.
-      </p>
+      <p class="eyebrow eyebrow--green">The Ball</p>
+      <h2>Three Match Balls</h2>
+      <p class="lede">Every ball scores 1 point. Size sets the pace. The 1.0 m Valley Ball is the tournament standard.</p>
 
-      <!-- 3 Match Balls with Labels strictly ON TOP and Transparent Seamless Floats -->
       <div class="ball-grid">
-        <!-- Ball 1: Foot Ball -->
         <article class="ball-card" style="border-color:rgba(255,42,66,.35)">
           <div class="ball-top-label" style="background:rgba(255,42,66,.08);border-left:3px solid var(--spec-red)">
-            <p class="spec-tag" style="color:var(--spec-red)">0.4 M · 0.84 KG · FAST &amp; TECHNICAL</p>
+            <p class="spec-tag" style="color:var(--spec-red)">0.4 M · 0.84 KG</p>
             <h3 class="ball-name">Foot Ball</h3>
           </div>
           <div class="ball-img-container">
             <img src="img/ball_foot_04m_space.jpg" alt="The 0.4 metre Foot Ball floating in space, with a banana beside it for scale" loading="lazy">
           </div>
           <div class="ball-body">
-            <p>Compact, fast, and demanding. Rewards sharp footwork, tight low-ground control, and accurate strikes along the sloped floor.</p>
+            <p>Small and fast. Rewards footwork and low, accurate strikes.</p>
           </div>
         </article>
 
-        <!-- Ball 2: Valley Ball -->
         <article class="ball-card" style="border-color:rgba(0,229,255,.35)">
           <div class="ball-top-label" style="background:rgba(0,229,255,.08);border-left:3px solid var(--spec-cyan)">
             <p class="spec-tag" style="color:var(--spec-cyan)">1.0 M · 2.20 KG · TOURNAMENT STANDARD</p>
@@ -658,195 +645,118 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
             <img src="img/ball_valley_10m_space.jpg" alt="The 1.0 metre Valley Ball floating in space, with a banana beside it for scale" loading="lazy">
           </div>
           <div class="ball-body">
-            <p>The official competition default. Balanced weight for clean volleys, jump spikes, and readable rebounds off the perimeter banks.</p>
+            <p>Balanced for volleys, spikes, and readable rebounds.</p>
           </div>
         </article>
 
-        <!-- Ball 3: Big Ball -->
         <article class="ball-card" style="border-color:rgba(255,208,0,.35)">
           <div class="ball-top-label" style="background:rgba(255,208,0,.08);border-left:3px solid var(--spec-yellow)">
-            <p class="spec-tag" style="color:var(--spec-yellow)">1.5 M · 3.89 KG · HEAVY &amp; AIRBORNE</p>
+            <p class="spec-tag" style="color:var(--spec-yellow)">1.5 M · 3.89 KG</p>
             <h3 class="ball-name">Big Ball</h3>
           </div>
           <div class="ball-img-container">
             <img src="img/ball_big_15m_space.jpg" alt="The 1.5 metre Big Ball floating in space, with a banana beside it for scale" loading="lazy">
           </div>
           <div class="ball-body">
-            <p>Maximum size and momentum. Creates long airborne rallies, high wall bounces, and heavy collisions on direct hits.</p>
+            <p>Heavy and airborne. Long rallies and big wall bounces.</p>
           </div>
         </article>
       </div>
-      <p class="ball-scale-note">All three balls are shown at the same scale. Banana for scale (0.2 m).</p>
+      <p class="ball-scale-note">Shown at the same scale. Banana for scale (0.2 m).</p>
     </div>
   </section>
 
-  <!-- ===================== THE 10 ATHLETES SHOWCASE ===================== -->
-  <section class="band" id="athletes">
+  <!-- ===================== HISTORY ===================== -->
+  <section class="band" id="history">
     <div class="wrap">
-      <p class="eyebrow eyebrow--orange">Playable Roster // 10 Athlete Kits</p>
-      <h2>The 10 Athletes Of The Valleyball Rainbow</h2>
+      <p class="eyebrow eyebrow--magenta">History</p>
+      <h2>The Slope Came First</h2>
       <p class="lede">
-        Every athlete in Valleyball runs on identical mass, sprint speed, jump height, and hitboxes. Choosing a kit is purely visual: pick your colorway, silhouette, and headwear, and let timing decide the match.
+        Mesoamerican ball courts had sloped walls that made reaching the ring hard. Modern sports flattened the ground. Valleyball puts the incline back.
       </p>
 
-      <div class="athlete-showcase-card">
-        <div class="athlete-wall-visual">
-          <img src="img/athletes/group_rainbow_home.png" width="1920" height="840" alt="All ten athletes of the Valleyball Rainbow in v0.5.0 Poster Cel assembled in spectral order on the Classic Valley center circle" loading="lazy">
-        </div>
-        <div class="athlete-showcase-body">
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px">
-            <span class="spec-pill" style="border-color:var(--spec-yellow);color:var(--spec-yellow)">10 Colorways · 10 Signature Headwear Pieces</span>
-            <span style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--mute);text-transform:uppercase">Identical Physics · Uniform Mass</span>
-          </div>
-          <p style="margin:0;color:var(--sub)">
-            Each kit pairs one of the 10 tournament colorways with a signature headwear piece, from a manager cap and sensor visor to a wicketkeeper helmet, gridiron horns, and rally headbands, all running on the exact same turf-court physics.
-          </p>
-
-          <div class="athlete-preview-grid">
-            <a class="athlete-chip" href="athletes.html#athlete-white">
-              <span class="athlete-chip-color" style="background:#F8FAFC;color:#F8FAFC"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">John Valleyball</span>
-                <span class="athlete-chip-role">White // Manager Classic Cap</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-black">
-              <span class="athlete-chip-color" style="background:#64748B;color:#64748B"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Umpire Bot</span>
-                <span class="athlete-chip-role">Black // Sensor VISOR</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-blue">
-              <span class="athlete-chip-color" style="background:#1D4ED8;color:#1D4ED8"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Bhavin Bhasin</span>
-                <span class="athlete-chip-role">Blue // Wicketkeeper Helmet</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-red">
-              <span class="athlete-chip-color" style="background:#D90429;color:#D90429"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Malik Modou</span>
-                <span class="athlete-chip-role">Red // Gridiron Horns</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-green">
-              <span class="athlete-chip-color" style="background:#15803D;color:#15803D"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Tupac Quispe</span>
-                <span class="athlete-chip-role">Green // Terrace Montera</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-purple">
-              <span class="athlete-chip-color" style="background:#8B5CF6;color:#8B5CF6"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Parisa Shirin</span>
-                <span class="athlete-chip-role">Purple // Silk Road Diadem</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-teal">
-              <span class="athlete-chip-color" style="background:#06B6D4;color:#06B6D4"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Kahu Manaaki</span>
-                <span class="athlete-chip-role">Teal // Wayfinder Cord</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-yellow">
-              <span class="athlete-chip-color" style="background:#FFD60A;color:#FFD60A"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Doña Catarina Sol</span>
-                <span class="athlete-chip-role">Yellow // Stadium Headset</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-orange">
-              <span class="athlete-chip-color" style="background:#EA580C;color:#EA580C"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Vinny Valerius</span>
-                <span class="athlete-chip-role">Orange // Winged Courier Cap</span>
-              </div>
-            </a>
-            <a class="athlete-chip" href="athletes.html#athlete-pink">
-              <span class="athlete-chip-color" style="background:#EC4899;color:#EC4899"></span>
-              <div class="athlete-chip-info">
-                <span class="athlete-chip-name">Kimi Kizuna</span>
-                <span class="athlete-chip-role">Pink // Bleacher Hachimaki</span>
-              </div>
-            </a>
-          </div>
-
-          <div class="athlete-cta-row">
-            <span style="font-family:var(--mono);font-size:12px;color:var(--sub)">Interactive 3D Kit Cards · All 10 Colorways &amp; Headwear</span>
-            <a class="athlete-cta-btn" href="athletes.html" data-cta="open_collector_deck" data-cta-loc="athletes">
-              View All 10 Athlete Kits ↗
-            </a>
-          </div>
-        </div>
-      </div>
+      <ol class="timeline">
+        <li>
+          <time>Fall 2015</time>
+          <h3>The idea</h3>
+          <p>It starts in a college class at the University of Oregon, studying the Mesoamerican ball game and its sloped courts.</p>
+        </li>
+        <li>
+          <time>Fall 2016 to Winter 2017</time>
+          <h3>First prototypes</h3>
+          <p>Simple playable prototypes built in Unity.</p>
+        </li>
+        <li>
+          <time>2020</time>
+          <h3>Building the court</h3>
+          <p>During the COVID shutdown: learning Blender and modeling the arena.</p>
+        </li>
+        <li>
+          <time>From late 2022</time>
+          <h3>Designing with AI</h3>
+          <p>After ChatGPT's release, the game design gets worked over with AI.</p>
+        </li>
+        <li>
+          <time>Winter 2025</time>
+          <h3>An Unreal prototype</h3>
+          <p>AI is now used directly to help build a minimum viable game in Unreal Engine.</p>
+        </li>
+        <li>
+          <time>Spring 2026</time>
+          <h3>The switch to three.js</h3>
+          <p>With frontier AI models advancing fast, the next version is set to be built in three.js.</p>
+        </li>
+        <li>
+          <time>August 2026</time>
+          <h3>The engine</h3>
+          <p>Active development of the game engine begins: three.js with Rapier physics.</p>
+        </li>
+        <li>
+          <time>September 2026</time>
+          <h3>First demo</h3>
+          <p>The first playable demo of Valleyball Versus is released on itch.io.</p>
+        </li>
+        <li>
+          <time>November 2026</time>
+          <h3>2v2 and the first public playtests</h3>
+          <p>2v2 team play arrives. Weekly Monday playtests begin in Eugene, and downloads for Windows, Mac, and Linux follow.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-06">December 6, 2026</time>
+          <h3>Clear the Circle</h3>
+          <p>The Clear the Circle buzzer rule joins the rules, along with four arenas in Valleyball Versus 0.5.</p>
+        </li>
+        <li class="is-next">
+          <time datetime="2026-12-27">December 27, 2026</time>
+          <h3>The Inaugural Valleyball Championship</h3>
+          <p>The sport's first championship, with 1v1 and 2v2 brackets, at Claim 52 Brewing in Eugene. <a href="https://valleyballvs.com/#championship" data-cta="org_history_championship" data-cta-loc="history">Details ↗</a></p>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <!-- ===================== TITLES ROADMAP ===================== -->
-  <section class="band" id="roadmap">
+  <!-- ===================== WHERE TO PLAY ===================== -->
+  <section class="band" id="play">
     <div class="wrap">
-      <p class="eyebrow eyebrow--magenta">The Title Roadmap</p>
-      <h2>Games Built On The Sport</h2>
-      <p class="lede" style="max-width:62ch">
-        Conceived over 10 years ago at the University of Oregon and tested across 4 to 5 earlier prototypes, Valleyball is a solo passion project built from the ground up for digital play. Valleyball Versus is free forever, with zero ads or pay-to-win mechanics, and each title scales the sport up from couch 1v1 and 2v2 matches to larger team play.
-      </p>
-
-      <div class="roadmap-grid">
-        <!-- Title 1: Versus (Playable Now) -->
-        <article class="road-card" style="border-color:rgba(127,227,176,.4)">
-          <div class="road-visual">
-            <img src="img/v050_splitscreen_4p.png" width="1920" height="1080" alt="Valleyball Versus v0.5.0 Poster Cel 2v2 quad splitscreen multiplayer in action" loading="lazy">
-          </div>
-          <div class="road-body">
-            <span class="status-pill status-pill--live">Playable now · v0.5.0</span>
-            <div class="road-title">Valleyball Versus</div>
-            <p>Four athletes, Poster Cel visuals across 4 arena environments, hold-to-release Power Spikes, Clear-the-Circle buzzer drama, and 60 FPS quad split-screen. Download free on Windows, macOS, and Linux, or play in your browser with up to four controllers, arcade fight-sticks, or shared keyboard.</p>
-            <div style="display:flex;gap:10px;align-items:center;margin-top:auto;flex-wrap:wrap">
-              <a class="road-link" href="https://valleyballvs.com/#rsvp" data-cta="org_roadmap_rsvp" data-cta-loc="org_roadmap">Dec 27 RSVP ↗</a>
-              <a class="road-link" href="https://valleyballvs.com" data-cta="org_roadmap_versus" data-cta-loc="org_roadmap" style="opacity:.9">Valleyball Versus ↗</a>
-              <a class="road-link" href="https://valleyballvs.com/how-to-play.html" data-cta="org_roadmap_howto" data-cta-loc="org_roadmap" style="opacity:.85">How to Play Guide ↗</a>
-              <a class="road-link" href="https://cascadiajac.itch.io/valleyball-versus" target="_blank" rel="noopener" data-cta-loc="org_roadmap" style="opacity:.85">Download / Play on itch.io ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Title 2: Arenas (In Development) -->
-        <article class="road-card" style="border-color:rgba(0,229,255,.3)">
-          <div class="road-visual">
-            <div class="placeholder-concept">
-              <span class="concept-badge concept-badge--dev">In Development</span>
-              <div class="concept-graphic">3v3 · 4v4 Squad Arenas</div>
-              <div class="concept-sub">Expanded Environments · Cel-Shaded Visuals · Dynamic Crowds</div>
-            </div>
-          </div>
-          <div class="road-body">
-            <span class="status-pill status-pill--dev">In development · Steam Wishlist Soon</span>
-            <div class="road-title">Valleyball Arenas</div>
-            <p>Expands the sport into 3v3 and 4v4 squad matches, adding more athlete customization, expanded capabilities, stylized cel-shaded visuals, new environments, and crowds.</p>
-            <span class="road-link" style="opacity:.9;color:var(--spec-cyan);cursor:default">Coming to Steam 2027</span>
-          </div>
-        </article>
-
-        <!-- Title 3: World Championship (In Design) -->
-        <article class="road-card" style="border-color:rgba(255,208,0,.3)">
-          <div class="road-visual">
-            <div class="placeholder-concept">
-              <span class="concept-badge concept-badge--des">In Design</span>
-              <div class="concept-graphic">7v7 Premier Athletics</div>
-              <div class="concept-sub">Broadcast Stadium · Pro League Seasons</div>
-            </div>
-          </div>
-          <div class="road-body">
-            <span class="status-pill status-pill--des">In design</span>
-            <div class="road-title">World Championship</div>
-            <p>Planned as the full-scale stadium edition with up to 7v7 team competition, broadcast stadium presentation, and professional league seasons.</p>
-            <span class="road-link" style="opacity:.6;cursor:default">Design Specification Phase</span>
-          </div>
-        </article>
+      <p class="eyebrow eyebrow--green">Play</p>
+      <h2>Where To Play</h2>
+      <div class="play-list">
+        <a class="play-row" href="https://valleyballvs.com/" data-cta="org_play_versus" data-cta-loc="org_play">
+          <span class="status-pill status-pill--live">Playable now</span>
+          <span class="play-title">Valleyball Versus</span>
+          <span class="play-desc">1v1 and 2v2 on one screen. Free on Windows, Mac, Linux, and browser.</span>
+          <span class="play-go">valleyballvs.com ↗</span>
+        </a>
+        <div class="play-row">
+          <span class="status-pill status-pill--dev">In development</span>
+          <span class="play-title">Valleyball Arenas</span>
+          <span class="play-desc">3v3 and 4v4 squads. Coming to Steam in 2027.</span>
+        </div>
+        <div class="play-row">
+          <span class="status-pill status-pill--des">In design</span>
+          <span class="play-title">World Championship</span>
+          <span class="play-desc">Up to 7v7 in a full stadium.</span>
+        </div>
       </div>
     </div>
   </section>
@@ -857,19 +767,18 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
 <footer>
   <div class="wrap foot">
     <nav class="foot-links" aria-label="Footer">
-      <a href="#principles">Principles</a>
-      <a href="https://valleyballvs.com/#rsvp">Dec 27 RSVP ↗</a>
-      <a href="https://www.reddit.com/r/valleyballversus/" target="_blank" rel="noopener">Reddit r/valleyballversus ↗</a>
+      <a href="#rules">Rules</a>
       <a href="https://www.youtube.com/@valleyballwc" target="_blank" rel="noopener">YouTube ↗</a>
       <a href="https://www.twitch.tv/valleyballsport" target="_blank" rel="noopener">Twitch ↗</a>
       <a href="https://www.tiktok.com/@valleyballthesport" target="_blank" rel="noopener">TikTok ↗</a>
       <a href="https://www.instagram.com/valleyballsport/" target="_blank" rel="noopener">Instagram ↗</a>
       <a href="https://bsky.app/profile/valleyball.bsky.social" target="_blank" rel="noopener">Bluesky ↗</a>
-      <a href="https://valleyballvs.com" target="_blank" rel="noopener">Valleyball Versus ↗</a>
+      <a href="https://www.reddit.com/r/valleyballversus/" target="_blank" rel="noopener">Reddit ↗</a>
+      <a href="/links">All Links</a>
       <a href="https://valleyballvs.com/privacy/">Privacy</a>
     </nav>
     <div class="foot-meta">
-      © 2026 Valleyball. All rights reserved. // Continuous-Momentum Arena Sport · Open Specification · v0.5.0
+      © 2026 Valleyball. All rights reserved. // Rules current as of December 2026
     </div>
   </div>
 </footer>
