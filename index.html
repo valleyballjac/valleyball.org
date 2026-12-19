@@ -58,6 +58,29 @@
 <link rel="icon" href="mark-sm.png">
 <link rel="canonical" href="https://valleyball.org/">
 <title>Valleyball: Rules and History of the Sport</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsOrganization",
+  "@id": "https://valleyball.org/#org",
+  "name": "Valleyball",
+  "url": "https://valleyball.org/",
+  "logo": "https://valleyball.org/mark-sm.png",
+  "sport": "Valleyball",
+  "email": "valleyballdev@gmail.com",
+  "description": "A sloped-court, full-contact ball sport with two raised hoops, instant end swaps after every goal, and no out of bounds or clock stoppages.",
+  "sameAs": [
+    "https://valleyballvs.com/",
+    "https://cascadiajac.itch.io/valleyball-versus",
+    "https://www.youtube.com/@ValleyballWC",
+    "https://www.twitch.tv/valleyballsport",
+    "https://www.tiktok.com/@valleyballthesport",
+    "https://www.instagram.com/valleyballsport/",
+    "https://bsky.app/profile/valleyball.bsky.social",
+    "https://www.reddit.com/r/ValleyballVersus/"
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;700&family=Syncopate:wght@400;700&display=swap">
@@ -134,7 +157,7 @@ p{margin:0 0 17px;color:var(--sub);max-width:64ch}
 .lede{font-size:clamp(17px,2vw,20.5px);line-height:1.6;font-weight:300;color:#E8E8F0}
 strong{color:var(--chalk);font-weight:500}
 
-.wordmark{font-family:var(--display);font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+.wordmark{font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;
           background:var(--spectral);-webkit-background-clip:text;background-clip:text;
           -webkit-text-fill-color:transparent;color:transparent}
 
@@ -402,7 +425,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
 <div class="top-spectral-bar" aria-hidden="true"></div>
 <header class="org-nav">
   <div class="wrap org-nav-inner">
-    <a class="org-nav-brand wordmark" href="/">Valleyball</a>
+    <a class="org-nav-brand wordmark" href="/" style="display:inline-flex;align-items:center;gap:10px"><img src="mark-sm.png" width="24" height="24" alt="" aria-hidden="true" style="width:24px;height:24px;border-radius:50%;flex:none"><span>Valleyball</span></a>
     <nav class="org-nav-links" aria-label="Sections">
       <a href="#rules">Rules</a>
       <a href="#arena">Court</a>
@@ -439,6 +462,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
 
       <div class="hero-cta-row">
         <a class="athlete-cta-btn" href="#rules" data-cta="org_hero_rules" data-cta-loc="hero">Read the Rules</a>
+        <a class="athlete-cta-btn" href="https://cascadiajac.itch.io/valleyball-versus" data-cta-loc="hero" style="background:rgba(255,255,255,.08);color:#F5F5F7;border:1px solid rgba(255,255,255,.3)">Play Free</a>
       </div>
     </div>
   </header>
@@ -464,7 +488,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
             width="1920"
             height="900"
             poster="img/poster_physics_bank.jpg"
-            aria-label="In-game footage: the 1.5 metre Big Ball comes down off the bank and rolls back toward the hoop, and a Green athlete chases it downhill and dives it through"
+            aria-label="In-game footage: the 1.5 meter Big Ball comes down off the bank and rolls back toward the hoop, and a Green athlete chases it downhill and dives it through"
           >
             <source src="img/video_physics_bank.mp4" type="video/mp4">
           </video>
@@ -692,19 +716,19 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
           <p>During the COVID shutdown: learning Blender and modeling the arena.</p>
         </li>
         <li>
-          <time>From late 2022</time>
-          <h3>Designing with AI</h3>
-          <p>After ChatGPT's release, the game design gets worked over with AI.</p>
+          <time>2022 to 2024</time>
+          <h3>Refining the rulebook</h3>
+          <p>Years of rules testing and iteration lock in the core loop: instant end swaps, continuous play, and full-contact momentum.</p>
         </li>
         <li>
           <time>Winter 2025</time>
           <h3>An Unreal prototype</h3>
-          <p>AI is now used directly to help build a minimum viable game in Unreal Engine.</p>
+          <p>A playable proof of concept built in Unreal Engine (with AI-assisted engineering) tests the sloped court and raised-hoop sightlines.</p>
         </li>
         <li>
           <time>Spring 2026</time>
-          <h3>The switch to three.js</h3>
-          <p>With frontier AI models advancing fast, the next version is set to be built in three.js.</p>
+          <h3>Moving to the browser</h3>
+          <p>To make the sport instant to try on any device, development shifts to three.js and Rapier physics with solo creator tooling and AI-assisted code.</p>
         </li>
         <li>
           <time>August 2026</time>
@@ -775,6 +799,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
       <a href="https://bsky.app/profile/valleyball.bsky.social" target="_blank" rel="noopener">Bluesky ↗</a>
       <a href="https://www.reddit.com/r/valleyballversus/" target="_blank" rel="noopener">Reddit ↗</a>
       <a href="/links">All Links</a>
+      <a href="mailto:valleyballdev@gmail.com">Contact</a>
       <a href="https://valleyballvs.com/privacy/">Privacy</a>
     </nav>
     <div class="foot-meta">
@@ -783,8 +808,8 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
   </div>
 </footer>
 
-<!-- Three.js for 3D spinning globe -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<!-- Three.js for 3D spinning globe (deferred to avoid render blocking) -->
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
 <script>
 /* =========================================================================
@@ -818,7 +843,7 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
   window.addEventListener('resize', resize);
   resize();
 
-  function animate() {
+  function drawFrame() {
     ctx.clearRect(0, 0, width, height);
     for (let s of stars) {
       s.twinkle += s.speed;
@@ -830,15 +855,22 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
       ctx.fill();
     }
     ctx.globalAlpha = 1;
-    requestAnimationFrame(animate);
   }
-  animate();
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  drawFrame();
+  if (!reducedMotion) {
+    (function animate() {
+      drawFrame();
+      requestAnimationFrame(animate);
+    })();
+  }
 })();
 
 /* =========================================================================
    2. HERO 3D ROTATING GLOBE (THREE.JS - HIGH RES 2048x1024, ANISOTROPY, NO HALO)
    ========================================================================= */
-(function initHeroGlobe() {
+function initHeroGlobe() {
   const mount = document.getElementById('globe-mount');
   const canvas = document.getElementById('globe-3d-canvas');
   if (!mount || !canvas || typeof THREE === 'undefined') {
@@ -954,25 +986,39 @@ footer{padding-block:42px 50px;background:var(--void);border-top:1px solid var(-
       }
     }, { passive: true });
 
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let last = performance.now();
     function render(now) {
-      requestAnimationFrame(render);
       const dt = Math.min((now - last) / 1000, 0.1);
       last = now;
 
       if (!isDragging) {
         manualRotSpeed *= 0.94;
-        mesh.rotation.y += (0.22 + manualRotSpeed) * dt;
+        mesh.rotation.y += ((reducedMotion ? 0 : 0.22) + manualRotSpeed) * dt;
       }
       renderer.render(scene, camera);
+      if (!reducedMotion || isDragging || Math.abs(manualRotSpeed) > 0.0005) {
+        requestAnimationFrame(render);
+      }
     }
+    texImg.addEventListener('load', () => {
+      texture.needsUpdate = true;
+      renderer.render(scene, camera);
+    });
+    mount.addEventListener('mousedown', () => { if (reducedMotion) requestAnimationFrame(render); });
+    mount.addEventListener('touchstart', () => { if (reducedMotion) requestAnimationFrame(render); }, { passive: true });
     requestAnimationFrame(render);
 
   } catch (e) {
     console.warn('WebGL init skipped:', e);
     document.body.classList.add('no-webgl');
   }
-})();
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initHeroGlobe);
+} else {
+  initHeroGlobe();
+}
 
 // ==================== REDUCED MOTION SAFEGUARD ====================
 // Per Modern Web Guidance: Pause autoplaying videos when user prefers reduced motion

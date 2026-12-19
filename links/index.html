@@ -77,7 +77,7 @@ body { min-height:100vh; overflow-x:hidden; }
 
 .globe { width:120px; height:120px; display:block; margin:0 auto 18px; filter:drop-shadow(0 10px 30px rgba(0,0,0,.8)); }
 h1 {
-  font-family:var(--display); font-weight:700; font-size:clamp(34px, 10vw, 52px); letter-spacing:.02em; line-height:1;
+  font-family:var(--display); font-weight:700; font-size:clamp(28px, 8.5vw, 48px); letter-spacing:.08em; line-height:1;
   background:var(--spectral); -webkit-background-clip:text; background-clip:text; color:transparent;
 }
 .kicker { margin-top:12px; font-weight:700; font-size:14px; letter-spacing:.08em; line-height:1.55; text-transform:uppercase; }
@@ -128,6 +128,7 @@ h1 {
   border:0 !important; white-space:nowrap !important;
 }
 .next .what h2 { color:var(--chalk); font-size:16px; font-weight:700; line-height:1.4; }
+.next[hidden], .btn[hidden] { display:none !important; }
 @media (prefers-reduced-motion:reduce) {
   .btn, .social a { transition:none; }
   .btn:hover, .btn:focus-visible, .social a:hover, .social a:focus-visible { transform:none; }
@@ -137,7 +138,7 @@ h1 {
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 <main class="wrap">
-  <img class="globe" src="../mark.png" alt="Valleyball globe ball" width="120" height="120">
+  <img class="globe" src="../mark-sm.png" alt="Valleyball globe ball" width="120" height="120">
   <h1>VALLEYBALL</h1>
   <div class="kicker">Millennia of sporting tradition.<br>A brand-new kind of competition.</div>
   <p class="tag">A sloped-court 3D physics sport with <b>real collisions</b>, <b>no referees</b>, <b>no clock stoppages</b>, and <b>a ball that never leaves play</b>.</p>
@@ -183,7 +184,7 @@ h1 {
   <p class="foot"><a href="https://valleyball.org/">valleyball.org</a> · <a href="https://valleyballvs.com/">valleyballvs.com</a> · <a href="https://valleyballvs.com/privacy/">Privacy</a></p>
 </main>
 <script>
-// Record which link was tapped (Analytics event "links_click" + play_game_click for itch.io).
+// Record which link was tapped (Analytics event "links_click" + play_game_click/startgg_click).
 document.querySelectorAll('[data-link]').forEach(function (a) {
   a.addEventListener('click', function () {
     var id = a.getAttribute('data-link');
@@ -191,10 +192,33 @@ document.querySelectorAll('[data-link]').forEach(function (a) {
       window.vbTrack('links_click', { link_id: id, link_url: a.href, transport_type: 'beacon' });
       if (id === 'play') {
         window.vbTrack('play_game_click', { cta_location: 'links_hub', link_url: a.href, transport_type: 'beacon' });
+      } else if (id === 'startgg') {
+        window.vbTrack('startgg_click', { cta_location: 'links_hub', link_url: a.href, transport_type: 'beacon' });
       }
     }
   });
 });
+
+// Hide expired Monday playtest link after Dec 21 and gently flip Dec 27 card after the event ends.
+(function () {
+  var now = Date.now();
+  var dec21Ends = Date.UTC(2026, 11, 22, 8, 0, 0);
+  var dec27Ends = Date.UTC(2026, 11, 28, 3, 0, 0);
+  if (now >= dec21Ends) {
+    var ptLink = document.querySelector('[data-link="playtests"]');
+    if (ptLink) ptLink.hidden = true;
+  }
+  if (now >= dec27Ends) {
+    var nextBox = document.querySelector('.next');
+    if (nextBox) nextBox.hidden = true;
+    var startgg = document.querySelector('[data-link="startgg"]');
+    if (startgg) startgg.hidden = true;
+    var rsvp = document.querySelector('[data-link="rsvp"]');
+    if (rsvp) rsvp.hidden = true;
+    var playBtn = document.querySelector('[data-link="play"]');
+    if (playBtn) playBtn.classList.add('primary');
+  }
+})();
 // Starfield backdrop, redrawn on resize.
 (function () {
   var c = document.getElementById('sky'), g = c.getContext('2d');
